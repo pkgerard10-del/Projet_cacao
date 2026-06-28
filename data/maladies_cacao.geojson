@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"maladie": "Swollen Shoot", "severite": 4}, "geometry": {"type": "Point", "coordinates": [-6.22, 6.84]}}, {"type": "Feature", "properties": {"maladie": "Pourriture brune", "severite": 2}, "geometry": {"type": "Point", "coordinates": [-6.15, 6.93]}}]}

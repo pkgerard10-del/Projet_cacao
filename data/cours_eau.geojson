@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"nom": "Riviere A"}, "geometry": {"type": "LineString", "coordinates": [[-6.5, 6.6], [-6.3, 6.8], [-6.1, 7.0]]}}]}

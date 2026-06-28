@@ -1,0 +1,23 @@
+=== RAPPORT FINAL DES ANALYSES CACAO ===
+
+--- Plantations ---
+Nombre : 3
+Rendement moyen : 900.00
+Âge moyen : 13.33
+
+--- Maladies ---
+Nombre de foyers : 2
+Sévérité moyenne : 3.00
+
+--- Zones ---
+zone
+Production faible     650.0
+Production élevée    1025.0
+Name: rendement_kg_ha, dtype: float64
+
+zone
+Production élevée    3.0
+Name: severite, dtype: float64
+
+--- Analyse combinée ---
+Corrélation rendement vs distance aux cours d'eau : 0.78

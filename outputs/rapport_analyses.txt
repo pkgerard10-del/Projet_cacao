@@ -1,0 +1,44 @@
+=== ANALYSE DES DONNÉES CACAO ===
+
+--- Plantations ---
+Nombre de plantations : 3
+Rendement moyen (kg/ha) : 900.00
+Âge moyen (ans) : 13.33
+Rendement max : 1200
+Rendement min : 650
+
+--- Maladies ---
+Nombre de foyers : 2
+Sévérité moyenne : 3.00
+Sévérité max : 4
+Sévérité min : 2
+
+--- Distances aux cours d'eau ---
+     id      dist_eau
+0  PL01  2.121320e-02
+1  PL02  2.121320e-02
+2  PL03  6.255837e-16
+Distance moyenne aux cours d'eau : 0.01
+
+--- Zones de production ---
+                zone  surface
+0  Production élevée    0.075
+1  Production faible    0.040
+
+Rendement moyen par zone :
+zone
+Production faible     650.0
+Production élevée    1025.0
+Name: rendement_kg_ha, dtype: float64
+
+Sévérité moyenne des maladies par zone :
+zone
+Production élevée    3.0
+Name: severite, dtype: float64
+
+--- Analyse combinée ---
+Corrélation rendement vs distance aux cours d'eau : 0.78
+
+Comparaison zones :
+Production faible -> Rendement moyen : 650.00, Âge moyen : 20.00
+Production élevée -> Rendement moyen : 1025.00, Âge moyen : 10.00

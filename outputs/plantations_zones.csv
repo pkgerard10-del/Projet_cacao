@@ -1,0 +1,4 @@
+id,culture,rendement_kg_ha,age_ans,geometry,dist_eau,index_right,zone
+PL01,Cacao,850,12,POINT (-6.25 6.82),0.02121320343559598,0,Production élevée
+PL02,Cacao,1200,8,POINT (-6.12 6.95),0.021213203435595986,0,Production élevée
+PL03,Cacao,650,20,POINT (-6.4 6.7),6.255837140068162e-16,1,Production faible
